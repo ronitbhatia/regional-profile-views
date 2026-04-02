@@ -30,6 +30,12 @@ Static output is written to `dist/` and can be deployed to Vercel, Netlify, Clou
 
 - [Vite](https://vitejs.dev/) + [React](https://react.dev/) + TypeScript
 
+## Link previews (LinkedIn, Slack, etc.)
+
+The app ships Open Graph tags and `public/og-image.png`. After deploy, if you change your production URL, update the absolute URLs in `index.html` (`og:url`, `og:image`, `twitter:image`, `canonical`).
+
+To refresh what LinkedIn shows: use the [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) and enter your live URL.
+
 ## Repository
 
 https://github.com/ronitbhatia/regional-profile-views
